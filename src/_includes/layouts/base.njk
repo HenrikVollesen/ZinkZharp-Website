@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="ZinkZharp tilbyder professionel knivslibning til private og professionelle køkkener.">
   <title>{{ title }} | ZinkZharp.dk</title>
-  <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="{{ '/css/site.css' | url }}">
   <script>try { document.documentElement.dataset.theme = localStorage.getItem('zz-theme') || 'dark'; } catch(e) {}</script>
 </head>
 <body>
@@ -16,17 +16,29 @@
   </header>
   <div class="shell">
     <aside id="sidebar" class="sidebar">
-      <div class="construction"><img src="/images/Under%20Construction2.png" alt="Under opbygning"></div>
-      <div class="brand"><img src="/images/ZinkZharpNoText.png" alt="ZinkZharp logo"><p>Velkommen til ZinkZharp.dk!</p><p>Siden er under opbygning. Hav lidt tålmodighed 😉</p></div>
+      <div class="construction"><img src="{{ '/images/Under%20Construction2.png' | url }}" alt="Under opbygning"></div>
+      <div class="brand"><img src="{{ '/images/ZinkZharpNoText.png' | url }}" alt="ZinkZharp logo"><p>Velkommen til ZinkZharp.dk!</p><p>Siden er under opbygning. Hav lidt tålmodighed 😉</p></div>
       <nav aria-label="Hovednavigation">
-        <a href="/" {% if page.url == '/' %}aria-current="page"{% endif %}>Hjem</a>
-        <a href="/about/" {% if page.url == '/about/' %}aria-current="page"{% endif %}>Om mig</a>
-        <a href="/my-services/" {% if page.url == '/my-services/' %}aria-current="page"{% endif %}>Slibning</a>
-        <a href="/references/" {% if page.url == '/references/' %}aria-current="page"{% endif %}>Omtale</a>
+        <a href="{{ '/' | url }}"
+       {% if page.url == '/' %}aria-current="page"{% endif %}>
+        Hjem
+    </a>
+        <a href="{{ '/about/' | url }}"
+       {% if page.url == '/about/' %}aria-current="page"{% endif %}>
+        Om mig
+    </a>
+        <a href="{{ '/my-services/' | url }}"
+       {% if page.url == '/my-services/' %}aria-current="page"{% endif %}>
+        Slibning
+    </a>
+        <a href="{{ '/references/' | url }}"
+       {% if page.url == '/references/' %}aria-current="page"{% endif %}>
+        Omtale
+    </a>
       </nav>
     </aside>
     <main id="main" class="content">{{ content | safe }}</main>
   </div>
-  <script src="/js/site.js" defer></script>
+  <script src="{{ '/js/site.js' | url }}" defer></script>
 </body>
 </html>
