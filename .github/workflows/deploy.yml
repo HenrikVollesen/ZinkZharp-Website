@@ -33,7 +33,7 @@ jobs:
       - name: Build Eleventy
         run: npm run build
         env:
-          ELEVENTY_PATH_PREFIX: "/ZinkZharp-Website/"
+          ELEVENTY_PATH_PREFIX: "/"
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
