@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="da" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="ZinkZharp tilbyder professionel knivslibning til private og professionelle køkkener.">
+  <title>{{ title }} | ZinkZharp.dk</title>
+  <link rel="stylesheet" href="/css/site.css">
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem('zz-theme') || 'dark'; } catch(e) {}</script>
+</head>
+<body>
+  <header class="header">
+    <button id="menu-toggle" type="button" aria-expanded="false" aria-controls="sidebar" aria-label="Åbn menu">☰ Menu</button>
+    <span>ZinkZharp.dk</span>
+    <button id="theme-toggle" type="button" aria-label="Skift farvetema">☀ / ☾</button>
+  </header>
+  <div class="shell">
+    <aside id="sidebar" class="sidebar">
+      <div class="construction"><img src="/images/Under%20Construction2.png" alt="Under opbygning"></div>
+      <div class="brand"><img src="/images/ZinkZharpNoText.png" alt="ZinkZharp logo"><p>Velkommen til ZinkZharp.dk!</p><p>Siden er under opbygning. Hav lidt tålmodighed 😉</p></div>
+      <nav aria-label="Hovednavigation">
+        <a href="/" {% if page.url == '/' %}aria-current="page"{% endif %}>Hjem</a>
+        <a href="/about/" {% if page.url == '/about/' %}aria-current="page"{% endif %}>Om mig</a>
+        <a href="/my-services/" {% if page.url == '/my-services/' %}aria-current="page"{% endif %}>Slibning</a>
+        <a href="/references/" {% if page.url == '/references/' %}aria-current="page"{% endif %}>Omtale</a>
+      </nav>
+    </aside>
+    <main id="main" class="content">{{ content | safe }}</main>
+  </div>
+  <script src="/js/site.js" defer></script>
+</body>
+</html>

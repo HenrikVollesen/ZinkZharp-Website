@@ -1,0 +1,11 @@
+# Node.js
+node_modules/
+
+# Eleventy build
+_site/
+
+# Visual Studio
+.vs/
+
+# Windows / macOS
+.DS_Store
